@@ -20,6 +20,26 @@
   <img src="https://img.shields.io/badge/Express-4.x-000000?logo=express&logoColor=white" alt="Express 4"/>
 </p>
 
+## 界面截图
+
+> 以下截图基于本地开发环境运行时采集（示例数据仅用于演示）。
+
+### 功能演示动图（字幕编辑 + 沉浸式）
+
+![功能演示动图（字幕编辑 + 沉浸式）](output/playwright/ui-edit-immersive-demo.gif)
+
+### 1) 主界面（音频库与空状态）
+
+![主界面（音频库与空状态）](output/playwright/ui-library-empty-state.png)
+
+### 2) 字幕播放与编辑视图
+
+![字幕播放与编辑视图](output/playwright/ui-player-subtitle-view.png)
+
+### 3) 系统设置面板（引擎与模型配置）
+
+![系统设置面板（引擎与模型配置）](output/playwright/ui-system-settings.png)
+
 ## 项目亮点
 
 - 本地优先转写：默认使用 `faster-whisper`，无云依赖也可运行。
