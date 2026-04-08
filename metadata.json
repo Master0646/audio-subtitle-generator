@@ -1,0 +1,5 @@
+{
+  "name": "Audio Subtitle Generator",
+  "description": "Upload audio files, play them with a custom player, and generate synchronized subtitles using Gemini AI.",
+  "requestFramePermissions": []
+}
